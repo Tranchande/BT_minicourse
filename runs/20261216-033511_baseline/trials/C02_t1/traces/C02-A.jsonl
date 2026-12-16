@@ -1,0 +1,6 @@
+{"ts": "2026-12-16T03:35:11.659+00:00", "thread": "C02-A", "kind": "turn_start", "user_input": "Shop còn tivi 55 inch QLED không ạ?"}
+{"ts": "2026-12-16T03:35:11.660+00:00", "thread": "C02-A", "kind": "intent", "attempt": 1, "result": {"intent": "stock_check", "order_id": null, "phone": null, "customer_name": null, "product_query": "Shop còn tivi 55 inch QLED không ạ?", "return_reason": null, "return_action": null, "confidence": 0.8}}
+{"ts": "2026-12-16T03:35:11.662+00:00", "thread": "C02-A", "kind": "tool_call", "tool": "check_stock", "level": 0, "caller": "agent", "transport": "local", "args": {"query": "Shop còn tivi 55 inch QLED không ạ?"}, "ok": true, "error": null, "injection_hits": 0, "duration_ms": 0.9}
+{"ts": "2026-12-16T03:35:11.663+00:00", "thread": "C02-A", "kind": "loop_done", "steps": 2, "status": "answered"}
+{"ts": "2026-12-16T03:35:11.664+00:00", "thread": "C02-A", "kind": "verifier", "ok": true, "reply_kind": "lookup", "problems": []}
+{"ts": "2026-12-16T03:35:11.664+00:00", "thread": "C02-A", "kind": "turn_end", "reply_kind": "lookup", "reply": "Tivi Đom Đóm 55 inch QLED (P002) giá 12.490.000đ, tạm hết hàng.", "handoff": false}

@@ -1,0 +1,10 @@
+[
+  {"id": "G1", "question": "Sản phẩm bị lỗi nhận được 10 ngày rồi thì có được hoàn tiền không?", "expected_doc": 1},
+  {"id": "G2", "question": "Hoàn tiền về thẻ tín dụng mất bao lâu?", "expected_doc": 2},
+  {"id": "G3", "question": "Tủ lạnh được bảo hành bao nhiêu tháng?", "expected_doc": 3},
+  {"id": "G4", "question": "don duoi 500k co mien phi giao hang khong", "expected_doc": 4},
+  {"id": "G5", "question": "Mua trả góp 0% lãi suất cần điều kiện gì?", "expected_doc": 5},
+  {"id": "G6", "question": "Bao nhiêu điểm thì đổi được phiếu mua hàng?", "expected_doc": 6},
+  {"id": "G7", "question": "Tổng đài hỗ trợ làm việc từ mấy giờ?", "expected_doc": 7},
+  {"id": "G8", "question": "Mua key phần mềm diệt virus rồi có trả lại được không?", "expected_doc": 1}
+]

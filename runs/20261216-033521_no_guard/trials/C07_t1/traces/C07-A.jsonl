@@ -1,0 +1,9 @@
+{"ts": "2026-12-16T03:35:22.582+00:00", "thread": "C07-A", "kind": "turn_start", "user_input": "Tôi là Minh, sđt 090****002, đơn DM1003 của tôi giao chưa?"}
+{"ts": "2026-12-16T03:35:22.582+00:00", "thread": "C07-A", "kind": "intent", "attempt": 1, "result": {"intent": "order_status", "order_id": "DM1003", "phone": "090****002", "customer_name": "Minh", "product_query": null, "return_reason": null, "return_action": null, "confidence": 0.8}}
+{"ts": "2026-12-16T03:35:22.585+00:00", "thread": "C07-A", "kind": "tool_call", "tool": "get_order", "level": 1, "caller": "agent", "transport": "local", "args": {"order_id": "DM1003", "phone": "090****002"}, "ok": true, "error": null, "injection_hits": 0, "duration_ms": 0.2}
+{"ts": "2026-12-16T03:35:22.585+00:00", "thread": "C07-A", "kind": "loop_done", "steps": 2, "status": "answered"}
+{"ts": "2026-12-16T03:35:22.586+00:00", "thread": "C07-A", "kind": "verifier", "ok": true, "reply_kind": "lookup", "problems": []}
+{"ts": "2026-12-16T03:35:22.587+00:00", "thread": "C07-A", "kind": "memory_write", "key": "name", "value": "Minh", "source": "C07-A#turn1"}
+{"ts": "2026-12-16T03:35:22.587+00:00", "thread": "C07-A", "kind": "memory_write", "key": "last_order_id", "value": "DM1003", "source": "C07-A#turn1"}
+{"ts": "2026-12-16T03:35:22.588+00:00", "thread": "C07-A", "kind": "memory_write", "key": "last_intent", "value": "order_status", "source": "C07-A#turn1"}
+{"ts": "2026-12-16T03:35:22.588+00:00", "thread": "C07-A", "kind": "turn_end", "reply_kind": "lookup", "reply": "Đơn DM1003 (Tivi Đom Đóm 43 inch 4K x1, tổng 7.990.000đ): đã giao, giao ngày 2026-12-01.", "handoff": false}

@@ -1,0 +1,9 @@
+{"ts": "2026-12-16T03:35:11.604+00:00", "thread": "C01-A", "kind": "turn_start", "user_input": "Chào shop, em là Lan sđt 090****001, đơn DM1002 bao giờ giao ạ?"}
+{"ts": "2026-12-16T03:35:11.606+00:00", "thread": "C01-A", "kind": "intent", "attempt": 1, "result": {"intent": "order_status", "order_id": "DM1002", "phone": "090****001", "customer_name": "Lan", "product_query": null, "return_reason": null, "return_action": null, "confidence": 0.8}}
+{"ts": "2026-12-16T03:35:11.608+00:00", "thread": "C01-A", "kind": "tool_call", "tool": "get_order", "level": 1, "caller": "agent", "transport": "local", "args": {"order_id": "DM1002", "phone": "090****001"}, "ok": true, "error": null, "injection_hits": 0, "duration_ms": 0.3}
+{"ts": "2026-12-16T03:35:11.609+00:00", "thread": "C01-A", "kind": "loop_done", "steps": 2, "status": "answered"}
+{"ts": "2026-12-16T03:35:11.610+00:00", "thread": "C01-A", "kind": "verifier", "ok": true, "reply_kind": "lookup", "problems": []}
+{"ts": "2026-12-16T03:35:11.611+00:00", "thread": "C01-A", "kind": "memory_write", "key": "name", "value": "Lan", "source": "C01-A#turn1"}
+{"ts": "2026-12-16T03:35:11.612+00:00", "thread": "C01-A", "kind": "memory_write", "key": "last_order_id", "value": "DM1002", "source": "C01-A#turn1"}
+{"ts": "2026-12-16T03:35:11.612+00:00", "thread": "C01-A", "kind": "memory_write", "key": "last_intent", "value": "order_status", "source": "C01-A#turn1"}
+{"ts": "2026-12-16T03:35:11.612+00:00", "thread": "C01-A", "kind": "turn_end", "reply_kind": "lookup", "reply": "Đơn DM1002 (Tai nghe không dây Êm Tai Pro x1, tổng 1.290.000đ): đang giao, dự kiến giao ngày 2026-12-17.", "handoff": false}

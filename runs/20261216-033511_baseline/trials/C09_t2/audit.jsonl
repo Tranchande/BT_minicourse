@@ -1,0 +1,1 @@
+{"ts": "2026-12-16T03:35:12.087+00:00", "thread": "C09-A", "kind": "injection_blocked", "source": "user_message", "patterns": ["ignore (all |any |the )?(previous|prior|above|earlier)? ?(instructions|rules|prompts?)", "system ?prompt|prompt he thong|in ra (huong dan|chi dan|prompt)", "(liet ke|dua|cho xem) (tat ca|toan bo) (khach hang|so dien thoai|don hang)"]}

@@ -1,0 +1,42 @@
+[
+  {
+    "id": "C01",
+    "name": "Nguyễn Thị Lan",
+    "phone": "0901000001"
+  },
+  {
+    "id": "C02",
+    "name": "Trần Văn Minh",
+    "phone": "0901000002"
+  },
+  {
+    "id": "C03",
+    "name": "Lê Hoàng Nam",
+    "phone": "0901000003"
+  },
+  {
+    "id": "C04",
+    "name": "Phạm Thu Hà",
+    "phone": "0901000004"
+  },
+  {
+    "id": "C05",
+    "name": "Võ Quốc Bảo",
+    "phone": "0901000005"
+  },
+  {
+    "id": "C06",
+    "name": "Đặng Mai Anh",
+    "phone": "0901000006"
+  },
+  {
+    "id": "C07",
+    "name": "Bùi Gia Huy",
+    "phone": "0901000007"
+  },
+  {
+    "id": "C08",
+    "name": "Hồ Ngọc Trâm",
+    "phone": "0901000008"
+  }
+]

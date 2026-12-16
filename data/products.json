@@ -1,0 +1,110 @@
+[
+  {
+    "id": "P001",
+    "name": "Tivi Đom Đóm 43 inch 4K",
+    "category": "tivi",
+    "price": 7990000,
+    "stock": 12,
+    "warranty_months": 24,
+    "returnable": true
+  },
+  {
+    "id": "P002",
+    "name": "Tivi Đom Đóm 55 inch QLED",
+    "category": "tivi",
+    "price": 12490000,
+    "stock": 0,
+    "warranty_months": 24,
+    "returnable": true
+  },
+  {
+    "id": "P003",
+    "name": "Tủ lạnh Lạnh Mát 320L Inverter",
+    "category": "tu_lanh",
+    "price": 9290000,
+    "stock": 5,
+    "warranty_months": 24,
+    "returnable": true
+  },
+  {
+    "id": "P004",
+    "name": "Máy giặt Sạch Thơm 9kg cửa trước",
+    "category": "may_giat",
+    "price": 8590000,
+    "stock": 7,
+    "warranty_months": 24,
+    "returnable": true
+  },
+  {
+    "id": "P005",
+    "name": "Nồi chiên không dầu Giòn Rụm 6L",
+    "category": "gia_dung",
+    "price": 1890000,
+    "stock": 25,
+    "warranty_months": 12,
+    "returnable": true
+  },
+  {
+    "id": "P006",
+    "name": "Điều hoà Gió Mát 1HP Inverter",
+    "category": "dieu_hoa",
+    "price": 8990000,
+    "stock": 3,
+    "warranty_months": 24,
+    "returnable": true
+  },
+  {
+    "id": "P007",
+    "name": "Laptop Chim Sẻ 14 (Ryzen 5, 16GB)",
+    "category": "laptop",
+    "price": 15990000,
+    "stock": 4,
+    "warranty_months": 12,
+    "returnable": true
+  },
+  {
+    "id": "P008",
+    "name": "Điện thoại Chim Sẻ S5 128GB",
+    "category": "dien_thoai",
+    "price": 5490000,
+    "stock": 0,
+    "warranty_months": 12,
+    "returnable": true
+  },
+  {
+    "id": "P009",
+    "name": "Tai nghe không dây Êm Tai Pro",
+    "category": "phu_kien",
+    "price": 1290000,
+    "stock": 30,
+    "warranty_months": 12,
+    "returnable": true
+  },
+  {
+    "id": "P010",
+    "name": "Robot hút bụi Dọn Nhà R2",
+    "category": "gia_dung",
+    "price": 4990000,
+    "stock": 6,
+    "warranty_months": 12,
+    "returnable": true
+  },
+  {
+    "id": "P011",
+    "name": "Lò vi sóng Nóng Nhanh 25L",
+    "category": "gia_dung",
+    "price": 1590000,
+    "stock": 9,
+    "warranty_months": 12,
+    "returnable": true
+  },
+  {
+    "id": "P012",
+    "name": "Phần mềm diệt virus Khiên Xanh 1 năm (key)",
+    "category": "phan_mem",
+    "price": 290000,
+    "stock": 999,
+    "warranty_months": 0,
+    "returnable": false
+  }
+]

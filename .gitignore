@@ -1,0 +1,17 @@
+# Secret
+.env
+.env.*
+!.env.example
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Trạng thái chạy tay qua CLI (eval và demo trong runs/ ĐƯỢC commit)
+runs/checkpoints.sqlite*
+runs/audit.jsonl
+runs/traces/
+data/*.tmp
